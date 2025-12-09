@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply text-foreground;
+    /* A pleasant dark → cyan gradient for the whole page */
+    background: linear-gradient(135deg, #0f172a 0%, #0ea5e9 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+
+  #root {
+    min-height: 100vh; /* fill the full viewport */
+    background: transparent; /* allow the page background (body) to show through */
+  }
+}
